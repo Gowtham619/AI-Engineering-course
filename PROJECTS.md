@@ -1,6 +1,6 @@
 # Projects
 
-24 projects: 21 track projects and 3 capstones. Each project gets a folder under `projects/` with a brief, starter code, a reference solution and a grading rubric as it is built. All are currently planned.
+24 projects: 21 track projects and 3 capstones. Each project gets a folder under `projects/` with a brief, starter code, a reference solution and a grading rubric as it is built. Projects with a link are built; the rest are planned.
 
 "Done when" is the minimum bar. Every project also needs tests and a README that explains the design.
 
@@ -8,7 +8,7 @@
 
 | ID | Project | Track | What you build | Done when |
 |---|---|---|---|---|
-| P01 | Streaming CLI chat client | 0 | A terminal chat app with streaming, conversation history, retries and an offline mock mode | It holds a multi-turn conversation and its tests pass without an API key |
+| P01 | [Streaming CLI chat client](projects/P01-cli-chat/README.md) | 0 | A terminal chat app with streaming, conversation history, failure handling and an offline mock mode | It holds a multi-turn conversation and its tests pass without an API key |
 | P02 | Async data pipeline | 1 | A typed, tested package that fetches, cleans and stores a real dataset concurrently | It processes 1,000+ records with rate limiting and over 90% test coverage |
 | P03 | Autocomplete and inverted-index engine | 2 | Prefix autocomplete with a trie and top-k ranking with a heap, over an inverted index | Queries return in under 10 ms on a 100k-document corpus |
 | P04 | PCA and gradient-descent visualizer | 3 | PCA via SVD and three optimizers from scratch, with plots of what they do | Your PCA matches scikit-learn's to numerical tolerance |

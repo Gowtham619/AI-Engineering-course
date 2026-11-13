@@ -19,6 +19,8 @@ README.md            entry point
 SYLLABUS.md          track overview
 PROJECTS.md          catalog of all 24 projects
 templates/           lesson template
+src/aicourse/        shared code: provider-agnostic LLM client with an offline mock
+tests/               tests for src/aicourse
 tracks/NN-slug/
   README.md          outcome, prerequisites, lesson list with status
   lessons/NN-slug/
