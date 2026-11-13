@@ -20,6 +20,10 @@ dev = [
     "pytest-cov>=7.1.0",
     "scikit-learn>=1.9.1",
 ]
+dl = [
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
 
 [build-system]
 requires = ["hatchling"]
