@@ -1,0 +1,47 @@
+# AI Engineering Course
+
+A hands-on course that takes a programmer who is new to AI to job-ready AI engineer. You learn each idea by building it from scratch, then by using the production tool, then by shipping a project.
+
+**Status:** in progress. The full syllabus and project catalog are written. One lesson is complete as the format reference: [7.2 BM25 from scratch](tracks/07-search-and-retrieval/lessons/02-bm25-from-scratch/README.md). Each track README shows which lessons are written.
+
+## What it covers
+
+18 tracks, 156 lessons, 24 projects. See [SYLLABUS.md](SYLLABUS.md) and [PROJECTS.md](PROJECTS.md).
+
+- **Foundations:** Python, data structures and algorithms, math
+- **Models:** machine learning, deep learning, transformers, foundation models, small language models, fine-tuning, RLHF
+- **Applications:** prompt and context engineering, keyword search and BM25, embeddings, RAG, agentic RAG, agents, MCP, harness engineering
+- **Tools:** LangChain, LangGraph, LlamaIndex, CrewAI, vendor agent SDKs, Langfuse
+- **Production:** inference engineering, system design, MLOps, DevSecOps and AI security, AWS deployment
+- **Career:** portfolio, resume, interviews
+
+## Who it is for
+
+You can already program in some language. You do not need prior ML, and you do not need a GPU for most of the course.
+
+## How a lesson works
+
+Every lesson follows the same structure ([template](templates/LESSON_TEMPLATE.md)): why it matters, the concept, a from-scratch implementation, the production version, pitfalls, exercises with solutions, a quiz, and interview questions.
+
+## Setup
+
+Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
+
+```bash
+uv sync
+```
+
+```bash
+uv run pytest
+```
+
+## Repo layout
+
+```
+SYLLABUS.md     track overview
+PROJECTS.md     all 24 projects
+tracks/         one folder per track: README plus lessons/
+projects/       project briefs, starter code and solutions (added as built)
+templates/      lesson template
+docs/specs/     course design
+```
