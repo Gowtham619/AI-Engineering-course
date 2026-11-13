@@ -11,7 +11,7 @@
 
 ## Why it matters
 
-"Give me the best k" is the final step of every retrieval system. BM25 scores thousands of documents and returns ten. Vector search scores candidates and returns five. A reranker scores fifty and keeps three. Sorting everything to take the first few is wasteful, and when scores arrive as a stream it is impossible. The heap is the structure built for exactly this, and you have already used it: `heapq.nsmallest` in lesson 7.2's `search`.
+"Give me the best k" is the final step of every retrieval system. BM25 scores thousands of documents and returns ten. Vector search scores candidates and returns five. A reranker scores fifty and keeps three. Sorting everything to take the first few is wasteful, and when scores arrive as a stream it is impossible. The heap is the structure built for exactly this, and you will use it again in lesson 7.2's BM25 search.
 
 Heaps also drive anything that says "do the most important thing next": Dijkstra's algorithm (lesson 2.7), beam search in text generation, and job schedulers.
 

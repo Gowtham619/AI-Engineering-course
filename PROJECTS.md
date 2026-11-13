@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | P01 | [Streaming CLI chat client](projects/P01-cli-chat/README.md) | 0 | A terminal chat app with streaming, conversation history, failure handling and an offline mock mode | It holds a multi-turn conversation and its tests pass without an API key |
 | P02 | [Async data pipeline](projects/P02-async-data-pipeline/README.md) | 1 | A typed, tested pipeline that concurrently fetches, validates, cleans and stores 1,200 reviews from an unreliable API | It processes every record with rate limiting and retries, and over 90% test coverage |
-| P03 | Autocomplete and inverted-index engine | 2 | Prefix autocomplete with a trie and top-k ranking with a heap, over an inverted index | Queries return in under 10 ms on a 100k-document corpus |
+| P03 | [Autocomplete and inverted-index engine](projects/P03-search-engine/README.md) | 2 | Prefix autocomplete with a trie and top-k ranking with a heap, over an inverted index | Search answers in under 10 ms at the 95th percentile on a 100k-document corpus |
 | P04 | PCA and gradient-descent visualizer | 3 | PCA via SVD and three optimizers from scratch, with plots of what they do | Your PCA matches scikit-learn's to numerical tolerance |
 | P05 | Autograd engine and MLP | 4 | A reverse-mode autograd engine and a multilayer perceptron trained with it | Gradients match PyTorch's and the MLP reaches 95% on MNIST |
 | P06 | PyTorch image classifier | 4 | A CNN with a full training loop, augmentation, checkpointing and an error analysis | It beats a stated baseline on CIFAR-10 and you can explain its worst mistakes |

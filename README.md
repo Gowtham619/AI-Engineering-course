@@ -2,7 +2,7 @@
 
 A hands-on course that takes a programmer who is new to AI to job-ready AI engineer. You learn each idea by building it from scratch, then by using the production tool, then by shipping a project.
 
-**Status:** in progress. The full syllabus and project catalog are written. [Track 0](tracks/00-orientation/README.md) and [Track 1](tracks/01-python/README.md) are complete with their projects, and [7.2 BM25 from scratch](tracks/07-search-and-retrieval/lessons/02-bm25-from-scratch/README.md) is written. Each track README shows which lessons are written.
+**Status:** in progress. The full syllabus and project catalog are written. [Track 0](tracks/00-orientation/README.md), [Track 1](tracks/01-python/README.md) and [Track 2](tracks/02-dsa/README.md) are complete with their projects, and [7.2 BM25 from scratch](tracks/07-search-and-retrieval/lessons/02-bm25-from-scratch/README.md) is written. Each track README shows which lessons are written.
 
 ## What it covers
 
@@ -38,7 +38,7 @@ uv run pytest
 ## Repo layout
 
 ```
-src/aicourse/   shared code: LLM client with an offline mock, fake review API
+src/aicourse/   shared code: LLM client with an offline mock, fake review API, synthetic corpus
 SYLLABUS.md     track overview
 PROJECTS.md     all 24 projects
 tracks/         one folder per track: README plus lessons/
