@@ -35,6 +35,12 @@ uv sync
 uv run pytest
 ```
 
+Track 4 onward uses PyTorch, which is a large optional install. Tests that need it are skipped until you add it:
+
+```bash
+uv sync --group dl
+```
+
 ## Repo layout
 
 ```
