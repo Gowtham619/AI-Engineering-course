@@ -19,7 +19,7 @@ README.md            entry point
 SYLLABUS.md          track overview
 PROJECTS.md          catalog of all 24 projects
 templates/           lesson template
-src/aicourse/        shared code: provider-agnostic LLM client with an offline mock
+src/aicourse/        shared code: provider-agnostic LLM client with an offline mock, fake data sources for projects
 tests/               tests for src/aicourse
 tracks/NN-slug/
   README.md          outcome, prerequisites, lesson list with status
@@ -57,7 +57,7 @@ Non-code lessons (career, parts of system design) drop sections 3 and 4.
 - Module and test file names are unique across the repo (`bm25.py`, `test_bm25.py`, `bm25_solutions.py`), because pytest imports lesson folders by putting them on `sys.path`.
 - From-scratch implementations use the standard library, NumPy or PyTorch only.
 - Code that calls an LLM is provider-agnostic, defaults to Claude, and has an offline mock mode so tests pass without an API key. The shared client is built with lesson 0.4.
-- Heavy dependencies (PyTorch, vLLM, LangGraph) are optional dependency groups per track, so the base install stays small.
+- NumPy, pandas, Pydantic, mypy and pytest are in the default dev group. Heavy dependencies (PyTorch, vLLM, LangGraph) are optional dependency groups per track, so the base install stays small.
 
 ## Build order
 

@@ -9,7 +9,7 @@
 | ID | Project | Track | What you build | Done when |
 |---|---|---|---|---|
 | P01 | [Streaming CLI chat client](projects/P01-cli-chat/README.md) | 0 | A terminal chat app with streaming, conversation history, failure handling and an offline mock mode | It holds a multi-turn conversation and its tests pass without an API key |
-| P02 | Async data pipeline | 1 | A typed, tested package that fetches, cleans and stores a real dataset concurrently | It processes 1,000+ records with rate limiting and over 90% test coverage |
+| P02 | [Async data pipeline](projects/P02-async-data-pipeline/README.md) | 1 | A typed, tested pipeline that concurrently fetches, validates, cleans and stores 1,200 reviews from an unreliable API | It processes every record with rate limiting and retries, and over 90% test coverage |
 | P03 | Autocomplete and inverted-index engine | 2 | Prefix autocomplete with a trie and top-k ranking with a heap, over an inverted index | Queries return in under 10 ms on a 100k-document corpus |
 | P04 | PCA and gradient-descent visualizer | 3 | PCA via SVD and three optimizers from scratch, with plots of what they do | Your PCA matches scikit-learn's to numerical tolerance |
 | P05 | Autograd engine and MLP | 4 | A reverse-mode autograd engine and a multilayer perceptron trained with it | Gradients match PyTorch's and the MLP reaches 95% on MNIST |

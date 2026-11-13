@@ -1,0 +1,12 @@
+ticket_id,customer_id,created_at,category,priority,resolution_hours,text
+1,c1,2026-03-02 09:15,billing,high,4.0,I was charged twice for my subscription this month.
+2,c2,2026-03-02 11:40,Billing,normal,12.5,Please send me an invoice for February.
+3,c1,2026-03-03 08:05, technical ,high,2.0,URGENT: the API returns 500 errors on every request.
+4,c3,2026-03-03 14:22,technical,,30.0,Search results are slow since the last update.
+5,c4,2026-03-04 10:00,account,low,48.0,How do I change the email address on my account?
+6,c2,2026-03-04 16:45,technical,normal,,The export button does nothing when I click it.
+7,c5,2026-03-05 09:30,billing,normal,8.0,
+8,c3,2026-03-05 13:10,Account,normal,20.0,I cannot reset my password and this is urgent.
+9,c9,2026-03-06 15:55,technical,high,6.0,Webhooks stopped firing after we rotated our key.
+3,c1,2026-03-03 08:05, technical ,high,2.0,URGENT: the API returns 500 errors on every request.
+10,c4,2026-03-09 10:20,billing,low,72.0,Can I get a discount for paying annually?
