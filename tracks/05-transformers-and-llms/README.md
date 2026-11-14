@@ -8,14 +8,14 @@
 
 | # | Lesson | What you learn | Status |
 |---|---|---|---|
-| 5.1 | Tokenization | BPE from scratch, WordPiece, SentencePiece, why token counts matter. | Planned |
-| 5.2 | The transformer block | Positional encodings, attention, MLP, layer norm, residual stream. | Planned |
-| 5.3 | GPT from scratch | A decoder-only model trained on a small corpus. | Planned |
-| 5.4 | Encoders, decoders and model families | BERT vs GPT vs T5, and what each is used for. | Planned |
-| 5.5 | Pretraining and foundation models | Data, objectives, scaling laws, what makes a model a foundation model. | Planned |
-| 5.6 | Decoding and sampling | Greedy, beam, temperature, nucleus sampling, constrained decoding. | Planned |
-| 5.7 | Small language models | SLM architectures, when a 1-4B model beats a frontier model, edge deployment. | Planned |
-| 5.8 | Fine-tuning | Full fine-tuning vs LoRA and QLoRA, building an instruction dataset. | Planned |
+| 5.1 | [Tokenization](lessons/01-tokenization/README.md) | BPE from scratch, WordPiece, SentencePiece, why token counts matter. | Written |
+| 5.2 | [The transformer block](lessons/02-the-transformer-block/README.md) | Positional encodings, attention, MLP, layer norm, residual stream. | Written |
+| 5.3 | [GPT from scratch](lessons/03-gpt-from-scratch/README.md) | A decoder-only model trained on a small corpus. | Written |
+| 5.4 | [Encoders, decoders and model families](lessons/04-encoders-decoders-and-model-families/README.md) | BERT vs GPT vs T5, and what each is used for. | Written |
+| 5.5 | [Pretraining and foundation models](lessons/05-pretraining-and-foundation-models/README.md) | Data, objectives, scaling laws, what makes a model a foundation model. | Written |
+| 5.6 | [Decoding and sampling](lessons/06-decoding-and-sampling/README.md) | Greedy, beam, temperature, nucleus sampling, constrained decoding. | Written |
+| 5.7 | [Small language models](lessons/07-small-language-models/README.md) | SLM architectures, when a 1-4B model beats a frontier model, edge deployment. | Written |
+| 5.8 | [Fine-tuning](lessons/08-fine-tuning/README.md) | Full fine-tuning vs LoRA and QLoRA, building an instruction dataset. | Written |
 | 5.9 | Distillation and synthetic data | Teaching a small model with a large one. | Planned |
 | 5.10 | RLHF and preference tuning | Reward models, PPO, DPO, and how chat models learn to be helpful. | Planned |
 | 5.11 | Reasoning and multimodal models | Extended thinking, vision inputs, how they change application design. | Planned |
@@ -23,5 +23,5 @@
 
 ## Projects
 
-- **P07** Tokenizer and GPT from scratch — see [PROJECTS.md](../../PROJECTS.md)
+- **P07** [Tokenizer and GPT from scratch](../../projects/P07-tokenizer-and-gpt-from-scratch/README.md)
 - **P08** LoRA fine-tuned small model — see [PROJECTS.md](../../PROJECTS.md)
