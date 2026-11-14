@@ -40,10 +40,10 @@ Always take the most likely token. It is deterministic and safe at each step. It
 
 | Token | T = 0.5 | T = 1 | T = 2 |
 |---|---|---|---|
-| ` cat` | 0.87 | 0.64 | 0.47 |
-| ` dog` | 0.12 | 0.24 | 0.29 |
+| ` cat` | 0.86 | 0.64 | 0.46 |
+| ` dog` | 0.12 | 0.24 | 0.28 |
 | ` fox` | 0.02 | 0.09 | 0.17 |
-| ` xyl` | 0.00 | 0.03 | 0.11 |
+| ` xyl` | 0.00 | 0.03 | 0.10 |
 
 Below 1, the distribution sharpens toward the top token; as `T` approaches 0 it becomes greedy. Above 1 it flattens, and unlikely tokens are chosen more often. Temperature never changes the *order* of the tokens, only how much the order matters.
 
