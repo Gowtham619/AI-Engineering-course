@@ -267,7 +267,7 @@ def pick_device() -> torch.device:
 
 
 def main(dataset: str = "digits", epochs: int = 15, device: torch.device | None = None,
-         checkpoint: Path | None = None) -> dict:
+         checkpoint: Path | None = None, batch_size: int = 64) -> dict:
     torch.manual_seed(0)
     data = load_digits_data() if dataset == "digits" else load_cifar10_data()
     normalize(data)
@@ -279,12 +279,15 @@ def main(dataset: str = "digits", epochs: int = 15, device: torch.device | None 
 
     baseline = LinearBaseline(data.x_train[0].numel(), n_classes)
     # A baseline deserves a fair chance: its own, larger, learning rate and as many epochs.
-    train(baseline, data, epochs, device, learning_rate=2e-2, use_augmentation=False)
+    train(baseline, data, epochs, device, batch_size, learning_rate=2e-2, use_augmentation=False)
     baseline_accuracy = accuracy(baseline, data.x_test, data.y_test, device)
 
     model = SmallResNet(channels, n_classes, width=32 if dataset == "digits" else 64,
                         stages=2 if dataset == "digits" else 3)
-    history = train(model, data, epochs, device, checkpoint=checkpoint)
+    history = train(model, data, epochs, device, batch_size, checkpoint=checkpoint)
+    for epoch in sorted({0, epochs // 4, epochs // 2, 3 * epochs // 4, epochs - 1}):
+        print(f"  epoch {epoch + 1:>3}: train loss {history.train_loss[epoch]:.3f}, "
+              f"val accuracy {history.val_accuracy[epoch]:.1%}")
     logits = predict_logits(model, data.x_test, device)
     test_accuracy = (logits.argmax(dim=1) == data.y_test).float().mean().item()
     matrix = confusion_matrix(data.y_test, logits.argmax(dim=1), n_classes)
@@ -305,6 +308,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Train an image classifier.")
     parser.add_argument("--dataset", choices=["digits", "cifar10"], default="digits")
     parser.add_argument("--epochs", type=int, default=15)
+    parser.add_argument("--batch-size", type=int, default=64)
     parser.add_argument("--checkpoint", type=Path)
     args = parser.parse_args()
-    main(args.dataset, args.epochs, checkpoint=args.checkpoint)
+    main(args.dataset, args.epochs, checkpoint=args.checkpoint, batch_size=args.batch_size)

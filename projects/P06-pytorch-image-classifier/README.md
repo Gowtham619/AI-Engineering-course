@@ -123,4 +123,31 @@ Questions to answer in your README:
 
 Two notes on those numbers. The baseline first scored 91.9%, because it had been given the CNN's learning rate. Tuned, it reached 97.0%. An undertrained baseline makes any model look good, and is one of the most common ways results are overstated. And the test set has 270 images, so the 1.5-point gap is four images: suggestive, not conclusive.
 
-**On CIFAR-10**, the reference solution has not been run: that needs the dataset download and a longer training run. Its numbers will be added here once it has been.
+**On CIFAR-10**, 20 epochs at batch size 128 on an Apple Silicon GPU, in roughly half an hour:
+
+```bash
+uv run --group dl python projects/P06-pytorch-image-classifier/solution/p06_classifier.py --dataset cifar10 --epochs 20 --batch-size 128
+```
+
+| Model | Test accuracy |
+|---|---|
+| Linear baseline | 36.2% |
+| Residual CNN, 1,923,914 parameters | 90.7% |
+
+| Epoch | Training loss | Validation accuracy |
+|---|---|---|
+| 1 | 1.386 | 45.2% |
+| 6 | 0.422 | 84.3% |
+| 11 | 0.207 | 89.2% |
+| 16 | 0.075 | 91.1% |
+| 20 | 0.046 | 91.1% |
+
+What the error analysis found:
+
+- **Weakest class:** cat, at 79.1%.
+- **Most confused pairs:** cat predicted as dog 89 times, dog as cat 68 times, cat as deer 34 times. Four-legged animals in similar poses are the hard cases, as you would expect.
+- **Most confident mistakes:** a cat called a frog and a dog called a deer, each with a reported confidence of 100%. Look at such images in your own run: some are odd crops or ambiguous, and they also show that a softmax confidence of 100% is not a guarantee (lesson 4.8, exercise 6).
+
+Three things to read from the curve. Validation accuracy stopped improving around epoch 16 while training loss kept falling, from 0.075 to 0.046: the start of overfitting (lesson 4.4). The contrast with digits is the lesson of 4.8 made concrete: on small centred digits a linear model reaches 97%, and on real photographs it reaches 36%, because here the features have to be learned. And the baseline used the learning rate tuned on digits; a sweep would likely raise it a few points, which would not change the conclusion. The test set has 10,000 images, so the model's accuracy is known to within about ±0.6 points.
+
+Results will differ slightly between machines and GPU types.
