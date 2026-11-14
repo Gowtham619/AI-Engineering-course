@@ -217,7 +217,7 @@ A second case came up while writing the tests. With a much smaller base model an
 - **No tie to the reference**, or too weak a one.
 - **Trusting the reward on text unlike its training data.**
 - **Measuring only the rewarded behaviour.** The no-penalty run scores 100% on it.
-- **Building DPO pairs from unrelated responses.** The first attempt in this lesson paired whole stories written for different prompts. It lowered the happy rate and wrecked the stories. Chosen and rejected must answer the same prompt.
+- **Building DPO pairs from unrelated responses.** The first attempt in this lesson paired whole stories written for different prompts. It wrecked the stories without teaching the preference. Chosen and rejected must answer the same prompt.
 - **Too high a learning rate.** At the fine-tuning rate, DPO here reached 14% valid.
 - **Noisy or inconsistent preferences**, which the model averages into mush.
 
