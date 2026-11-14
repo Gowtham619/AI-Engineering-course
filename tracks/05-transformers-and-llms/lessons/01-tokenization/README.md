@@ -112,7 +112,7 @@ Tokens are the model's atoms. It cannot see inside them unless it has learned to
 
 ## Build it from scratch
 
-[bpe_tokenizer.py](bpe_tokenizer.py), tested in [test_bpe_tokenizer.py](test_bpe_tokenizer.py). It needs no dependencies and trains in a fraction of a second:
+The tokenizer is in [src/aicourse/bpe.py](../../../../src/aicourse/bpe.py), about 150 lines, in the shared package because later lessons tokenize with it. [bpe_tokenizer.py](bpe_tokenizer.py) runs the demonstration and [test_bpe_tokenizer.py](test_bpe_tokenizer.py) tests it. It needs no dependencies and trains in a fraction of a second:
 
 ```bash
 uv run python tracks/05-transformers-and-llms/lessons/01-tokenization/bpe_tokenizer.py

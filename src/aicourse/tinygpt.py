@@ -199,8 +199,12 @@ def learning_rate_at(step: int, total_steps: int, peak: float, warmup_steps: int
 def train_gpt(model: GPT, train_data: torch.Tensor, val_data: torch.Tensor | None = None,
               steps: int = 1000, batch_size: int = 32, learning_rate: float = 3e-3,
               weight_decay: float = 0.01, eval_every: int = 250, seed: int = 0,
-              device: torch.device | None = None) -> dict[str, list]:
-    """Train a GPT on a 1-D tensor of token IDs. Returns the loss history."""
+              device: torch.device | None = None, on_eval=None) -> dict[str, list]:
+    """Train a GPT on a 1-D tensor of token IDs. Returns the loss history.
+
+    `on_eval(step, model)`, if given, is called at every evaluation point; use
+    it to measure anything else about the model as training goes on.
+    """
     device = device or torch.device("cpu")
     model.to(device)
     generator = torch.Generator().manual_seed(seed)
@@ -223,4 +227,6 @@ def train_gpt(model: GPT, train_data: torch.Tensor, val_data: torch.Tensor | Non
             history["train_loss"].append(sum(recent) / len(recent))
             history["val_loss"].append(estimate_loss(model, val_data) if val_data is not None else float("nan"))
             recent = []
+            if on_eval is not None:
+                on_eval(step + 1, model)
     return history
