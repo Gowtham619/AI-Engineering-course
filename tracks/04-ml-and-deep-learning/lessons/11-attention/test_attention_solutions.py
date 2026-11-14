@@ -1,9 +1,11 @@
 import numpy as np
 import pytest
 
-from attention import self_attention
-from attention_solutions import (attention_cost, attention_entropy, combined_mask, cross_attention,
-                                 padding_mask, sinusoidal_positions)
+pytest.importorskip("torch")               # attention.py defines its PyTorch classes at import time
+
+from attention import self_attention  # noqa: E402
+from attention_solutions import (attention_cost, attention_entropy, combined_mask,  # noqa: E402
+                                 cross_attention, padding_mask, sinusoidal_positions)
 
 
 def test_padding_mask():

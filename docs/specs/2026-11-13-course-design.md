@@ -57,7 +57,7 @@ Non-code lessons (career, parts of system design) drop sections 3 and 4.
 - Module and test file names are unique across the repo (`bm25.py`, `test_bm25.py`, `bm25_solutions.py`), because pytest imports lesson folders by putting them on `sys.path`.
 - From-scratch implementations use the standard library, NumPy or PyTorch only.
 - Code that calls an LLM is provider-agnostic, defaults to Claude, and has an offline mock mode so tests pass without an API key. The shared client is built with lesson 0.4.
-- NumPy, pandas, Pydantic, scikit-learn, matplotlib, mypy and pytest are in the default dev group. Heavy dependencies (PyTorch, vLLM, LangGraph) are optional dependency groups per track, so the base install stays small.
+- NumPy, pandas, Pydantic, scikit-learn, matplotlib, mypy and pytest are in the default dev group. Heavy dependencies (PyTorch, vLLM, LangGraph) are optional dependency groups, so the base install stays small: `uv sync --group dl` adds PyTorch. Tests that need an optional dependency skip themselves when it is absent.
 
 ## Build order
 

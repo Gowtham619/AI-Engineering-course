@@ -1,7 +1,11 @@
 import numpy as np
 import pytest
 
-from attention import attention, causal_mask, self_attention, softmax
+torch = pytest.importorskip("torch")       # attention.py defines its PyTorch classes at import time
+from torch import nn  # noqa: E402
+
+from attention import (AttentionClassifier, MultiHeadAttention, attention, causal_mask,  # noqa: E402
+                       self_attention, softmax, train_remember_first)
 
 
 def test_worked_example():
@@ -77,11 +81,6 @@ def test_scaling_keeps_scores_from_growing_with_dimension():
 
 
 # --- PyTorch parts ---------------------------------------------------------------------------------
-
-torch = pytest.importorskip("torch")
-from torch import nn  # noqa: E402
-
-from attention import AttentionClassifier, MultiHeadAttention, train_remember_first  # noqa: E402
 
 
 def test_numpy_attention_matches_pytorch():
