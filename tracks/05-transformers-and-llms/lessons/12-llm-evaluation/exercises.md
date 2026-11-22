@@ -30,7 +30,7 @@ Write `detection_rate(p_a, p_b, n)`: simulate many evaluations of two systems on
 <details>
 <summary>Answer</summary>
 
-About 600 cases; 200 gives 32%, 500 gives 73%, 1,000 gives 98%. With equal accuracies the test should declare a winner only at its false-positive rate, and since we count only "B better" the rate should be at most about 2.5% to 5%. If it is much higher, the test or the simulation is wrong.
+Between 500 and 600 cases: 500 gives 73%, 600 gives 87%, 1,000 gives 98%, and 200 only 32%. With equal accuracies the test should declare a winner only at its false-positive rate, and since we count only "B better" the rate should be at most about 2.5% to 5%. If it is much higher, the test or the simulation is wrong.
 
 </details>
 

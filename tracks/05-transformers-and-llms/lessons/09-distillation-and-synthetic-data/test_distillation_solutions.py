@@ -1,6 +1,8 @@
 import pytest
 
-from distillation_solutions import distinct_ngrams, exact_duplicate_rate, filter_report
+pytest.importorskip("torch")       # the solutions module imports the lesson's PyTorch code
+
+from distillation_solutions import distinct_ngrams, exact_duplicate_rate, filter_report  # noqa: E402
 
 
 def test_distinct_ngrams_and_duplicates():
