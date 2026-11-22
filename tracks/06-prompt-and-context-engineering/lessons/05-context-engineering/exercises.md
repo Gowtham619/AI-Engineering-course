@@ -43,7 +43,7 @@ Find the questions for which the answer article is not in the top 3. What do the
 <details>
 <summary>Answer</summary>
 
-They mostly use different words from the fact sentence ("battery last" against "a full charge lasts"). Title words carry the topic, so weighting them helps. Track 7 covers the general fix: combining keyword search with embedding search.
+All four are price questions ("How much does the Atlas router cost?"). The article says "costs" and its title says "price"; the ranker matches whole words, so "cost" matches neither, and the product name alone ties all five of that product's articles. Two fixes: reduce words to a common stem ("costs" to "cost"), or add synonyms to the query. Track 7 covers both, and the general fix for vocabulary mismatch: combining keyword search with embedding search.
 
 </details>
 
