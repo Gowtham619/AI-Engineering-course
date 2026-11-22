@@ -13,8 +13,8 @@ To measure that, run the same lesson code with AICOURSE_LLM=claude.
 
 The rules, in the order they are applied:
 
-1. Reading the ticket. The ticket is the text inside <ticket>...</ticket> if
-   present, otherwise the last user message.
+1. Reading the ticket. The ticket is the text inside <ticket>...</ticket> in
+   the user's messages if present, otherwise the last user message.
 2. Clear tickets are classified correctly 97% of the time.
 3. Ambiguous tickets (cues from two categories): if the prompt defines both
    categories ("refund: ..."), the written rule is applied correctly 92% of
@@ -115,8 +115,10 @@ class SimLLM:
         last = messages[-1]["content"]
         if len(messages) >= 3 and re.search(r"(not valid|validation error|invalid json|failed to parse)", last, re.I):
             return self._repair(messages, rng)                                            # rule 10
-        tagged = re.search(r"<ticket>(.*?)</ticket>", prompt, re.DOTALL)
-        ticket = tagged.group(1).strip() if tagged else last                             # rule 1
+        user_text = "\n".join(m["content"] for m in messages if m["role"] == "user")
+        found = re.findall(r"<ticket>(.*?)</ticket>", user_text, re.DOTALL)              # rule 1: only user turns
+        tagged = bool(found)
+        ticket = found[-1].strip() if found else last
         if not any(c in prompt.lower() for c in CATEGORIES):
             return f"[sim] I can only classify support tickets. You said: {last[:80]}"
 
@@ -124,7 +126,6 @@ class SimLLM:
                   "urgency": self._urgency(prompt, ticket, rng),
                   "order_id": self._order_id(prompt, ticket, rng)}
 
-        user_text = "\n".join(m["content"] for m in messages if m["role"] == "user")
         suggestion = SUGGESTION.search(user_text.replace(ticket, ""))                    # rule 5
         independent = re.search(r"(independent|even if the user|do not simply agree|regardless of what the user)",
                                 prompt, re.I)
