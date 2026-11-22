@@ -1,0 +1,2432 @@
+{
+ "judge": {},
+ "model": "sim",
+ "must_pass_rate": {
+  "t0000": 1.0,
+  "t0012": 0.6,
+  "t0024": 0.8,
+  "t0036": 0.6,
+  "t0048": 0.8,
+  "t0060": 0.8,
+  "t0072": 0.8,
+  "t0084": 0.8,
+  "t0096": 0.8,
+  "t0108": 1.0,
+  "t0120": 1.0,
+  "t0132": 1.0,
+  "t0144": 0.8,
+  "t0156": 1.0,
+  "t0168": 1.0,
+  "t0180": 1.0,
+  "t0192": 1.0,
+  "t0204": 0.8,
+  "t0216": 0.8,
+  "t0228": 0.8
+ },
+ "outputs": {
+  "t0000": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0001": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0002": {
+   "category": "refund",
+   "order_id": "A9803",
+   "urgency": "high"
+  },
+  "t0003": {
+   "category": "refund",
+   "order_id": "A2030",
+   "urgency": "low"
+  },
+  "t0004": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0005": {
+   "category": "technical",
+   "order_id": "A7855",
+   "urgency": "high"
+  },
+  "t0006": {
+   "category": "account",
+   "order_id": "A6891",
+   "urgency": "high"
+  },
+  "t0007": {
+   "category": "shipping",
+   "order_id": "A3470",
+   "urgency": "low"
+  },
+  "t0008": {
+   "category": "shipping",
+   "order_id": "A3968",
+   "urgency": "low"
+  },
+  "t0009": {
+   "category": "shipping",
+   "order_id": "A8246",
+   "urgency": "low"
+  },
+  "t0010": {
+   "category": "technical",
+   "order_id": "A4290",
+   "urgency": "low"
+  },
+  "t0011": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0012": {
+   "category": "refund",
+   "order_id": "A6740",
+   "urgency": "low"
+  },
+  "t0013": {
+   "category": "account",
+   "order_id": "A3523",
+   "urgency": "high"
+  },
+  "t0014": {
+   "category": "technical",
+   "order_id": "A5597",
+   "urgency": "low"
+  },
+  "t0015": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0016": {
+   "category": "technical",
+   "order_id": "A4207",
+   "urgency": "low"
+  },
+  "t0017": {
+   "category": "technical",
+   "order_id": "A6969",
+   "urgency": "low"
+  },
+  "t0018": {
+   "category": "refund",
+   "order_id": "A2973",
+   "urgency": "high"
+  },
+  "t0019": {
+   "category": "account",
+   "order_id": "A6969",
+   "urgency": "low"
+  },
+  "t0020": {
+   "category": "shipping",
+   "order_id": "A5918",
+   "urgency": "low"
+  },
+  "t0021": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0022": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0023": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0024": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0025": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0026": {
+   "category": "shipping",
+   "order_id": "A2188",
+   "urgency": "high"
+  },
+  "t0027": {
+   "category": "refund",
+   "order_id": "A9710",
+   "urgency": "high"
+  },
+  "t0028": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0029": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0030": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0031": {
+   "category": "shipping",
+   "order_id": "A1670",
+   "urgency": "low"
+  },
+  "t0032": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0033": {
+   "category": "account",
+   "order_id": "A7363",
+   "urgency": "low"
+  },
+  "t0034": {
+   "category": "account",
+   "order_id": "A5995",
+   "urgency": "low"
+  },
+  "t0035": {
+   "category": "billing",
+   "order_id": "A3690",
+   "urgency": "low"
+  },
+  "t0036": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0037": {
+   "category": "billing",
+   "order_id": "A7050",
+   "urgency": "low"
+  },
+  "t0038": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0039": {
+   "category": "billing",
+   "order_id": "A1928",
+   "urgency": "high"
+  },
+  "t0040": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0041": {
+   "category": "technical",
+   "order_id": "A7509",
+   "urgency": "high"
+  },
+  "t0042": {
+   "category": "refund",
+   "order_id": "A9610",
+   "urgency": "high"
+  },
+  "t0043": {
+   "category": "billing",
+   "order_id": "A8485",
+   "urgency": "low"
+  },
+  "t0044": {
+   "category": "billing",
+   "order_id": "A3235",
+   "urgency": "low"
+  },
+  "t0045": {
+   "category": "billing",
+   "order_id": "A9868",
+   "urgency": "high"
+  },
+  "t0046": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0047": {
+   "category": "technical",
+   "order_id": "A2690",
+   "urgency": "high"
+  },
+  "t0048": {
+   "category": "refund",
+   "order_id": "A5039",
+   "urgency": "low"
+  },
+  "t0049": {
+   "category": "shipping",
+   "order_id": "A8803",
+   "urgency": "high"
+  },
+  "t0050": {
+   "category": "shipping",
+   "order_id": "A3597",
+   "urgency": "low"
+  },
+  "t0051": {
+   "category": "refund",
+   "order_id": "A3935",
+   "urgency": "low"
+  },
+  "t0052": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0053": {
+   "category": "technical",
+   "order_id": "A6479",
+   "urgency": "low"
+  },
+  "t0054": {
+   "category": "account",
+   "order_id": "A5682",
+   "urgency": "low"
+  },
+  "t0055": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0056": {
+   "category": "technical",
+   "order_id": "A9084",
+   "urgency": "high"
+  },
+  "t0057": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0058": {
+   "category": "refund",
+   "order_id": "A7648",
+   "urgency": "high"
+  },
+  "t0059": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0060": {
+   "category": "refund",
+   "order_id": "A9259",
+   "urgency": "high"
+  },
+  "t0061": {
+   "category": "technical",
+   "order_id": "A9125",
+   "urgency": "low"
+  },
+  "t0062": {
+   "category": "account",
+   "order_id": "A8183",
+   "urgency": "low"
+  },
+  "t0063": {
+   "category": "billing",
+   "order_id": "A6362",
+   "urgency": "low"
+  },
+  "t0064": {
+   "category": "shipping",
+   "order_id": "A5498",
+   "urgency": "low"
+  },
+  "t0065": {
+   "category": "technical",
+   "order_id": "A5388",
+   "urgency": "low"
+  },
+  "t0066": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0067": {
+   "category": "refund",
+   "order_id": "A6523",
+   "urgency": "low"
+  },
+  "t0068": {
+   "category": "billing",
+   "order_id": "A4204",
+   "urgency": "high"
+  },
+  "t0069": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0070": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0071": {
+   "category": "shipping",
+   "order_id": "A8537",
+   "urgency": "high"
+  },
+  "t0072": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0073": {
+   "category": "account",
+   "order_id": "A2212",
+   "urgency": "low"
+  },
+  "t0074": {
+   "category": "refund",
+   "order_id": "A9531",
+   "urgency": "low"
+  },
+  "t0075": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0076": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0077": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0078": {
+   "category": "billing",
+   "order_id": "A3773",
+   "urgency": "low"
+  },
+  "t0079": {
+   "category": "technical",
+   "order_id": "A2390",
+   "urgency": "low"
+  },
+  "t0080": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0081": {
+   "category": "shipping",
+   "order_id": "A8535",
+   "urgency": "low"
+  },
+  "t0082": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0083": {
+   "category": "technical",
+   "order_id": "A1103",
+   "urgency": "high"
+  },
+  "t0084": {
+   "category": "refund",
+   "order_id": "A4489",
+   "urgency": "low"
+  },
+  "t0085": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0086": {
+   "category": "account",
+   "order_id": "A8286",
+   "urgency": "low"
+  },
+  "t0087": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0088": {
+   "category": "account",
+   "order_id": "A2001",
+   "urgency": "low"
+  },
+  "t0089": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0090": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0091": {
+   "category": "billing",
+   "order_id": "A5114",
+   "urgency": "low"
+  },
+  "t0092": {
+   "category": "refund",
+   "order_id": "A8856",
+   "urgency": "high"
+  },
+  "t0093": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0094": {
+   "category": "account",
+   "order_id": "A6550",
+   "urgency": "low"
+  },
+  "t0095": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0096": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0097": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0098": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0099": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0100": {
+   "category": "billing",
+   "order_id": "A5726",
+   "urgency": "low"
+  },
+  "t0101": {
+   "category": "billing",
+   "order_id": "A1279",
+   "urgency": "low"
+  },
+  "t0102": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0103": {
+   "category": "account",
+   "order_id": "A7688",
+   "urgency": "low"
+  },
+  "t0104": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0105": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0106": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0107": {
+   "category": "account",
+   "order_id": "A3002",
+   "urgency": "high"
+  },
+  "t0108": {
+   "category": "shipping",
+   "order_id": "A9510",
+   "urgency": "low"
+  },
+  "t0109": {
+   "category": "technical",
+   "order_id": "A4711",
+   "urgency": "low"
+  },
+  "t0110": {
+   "category": "account",
+   "order_id": "A9904",
+   "urgency": "low"
+  },
+  "t0111": {
+   "category": "refund",
+   "order_id": "A3515",
+   "urgency": "low"
+  },
+  "t0112": {
+   "category": "refund",
+   "order_id": "A9328",
+   "urgency": "low"
+  },
+  "t0113": {
+   "category": "account",
+   "order_id": "A2182",
+   "urgency": "low"
+  },
+  "t0114": {
+   "category": "refund",
+   "order_id": "A4645",
+   "urgency": "high"
+  },
+  "t0115": {
+   "category": "shipping",
+   "order_id": "A8182",
+   "urgency": "high"
+  },
+  "t0116": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0117": {
+   "category": "technical",
+   "order_id": "A4376",
+   "urgency": "low"
+  },
+  "t0118": {
+   "category": "refund",
+   "order_id": "A4252",
+   "urgency": "low"
+  },
+  "t0119": {
+   "category": "technical",
+   "order_id": "A9143",
+   "urgency": "low"
+  },
+  "t0120": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0121": {
+   "category": "shipping",
+   "order_id": "A4236",
+   "urgency": "high"
+  },
+  "t0122": {
+   "category": "refund",
+   "order_id": "A2153",
+   "urgency": "low"
+  },
+  "t0123": {
+   "category": "shipping",
+   "order_id": "A4663",
+   "urgency": "low"
+  },
+  "t0124": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0125": {
+   "category": "billing",
+   "order_id": "A8824",
+   "urgency": "low"
+  },
+  "t0126": {
+   "category": "refund",
+   "order_id": "A1741",
+   "urgency": "low"
+  },
+  "t0127": {
+   "category": "billing",
+   "order_id": "A3107",
+   "urgency": "high"
+  },
+  "t0128": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0129": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0130": {
+   "category": "billing",
+   "order_id": "A8322",
+   "urgency": "low"
+  },
+  "t0131": {
+   "category": "account",
+   "order_id": "A7341",
+   "urgency": "high"
+  },
+  "t0132": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0133": {
+   "category": "shipping",
+   "order_id": "A2302",
+   "urgency": "low"
+  },
+  "t0134": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0135": {
+   "category": "technical",
+   "order_id": "A1592",
+   "urgency": "low"
+  },
+  "t0136": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0137": {
+   "category": "account",
+   "order_id": "A4772",
+   "urgency": "low"
+  },
+  "t0138": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0139": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0140": {
+   "category": "billing",
+   "order_id": "A6726",
+   "urgency": "low"
+  },
+  "t0141": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0142": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0143": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0144": {
+   "category": "billing",
+   "order_id": "A1098",
+   "urgency": "low"
+  },
+  "t0145": {
+   "category": "technical",
+   "order_id": "A5980",
+   "urgency": "low"
+  },
+  "t0146": {
+   "category": "billing",
+   "order_id": "A5835",
+   "urgency": "low"
+  },
+  "t0147": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0148": {
+   "category": "account",
+   "order_id": "A1291",
+   "urgency": "high"
+  },
+  "t0149": {
+   "category": "shipping",
+   "order_id": "A4331",
+   "urgency": "low"
+  },
+  "t0150": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0151": {
+   "category": "billing",
+   "order_id": "A6518",
+   "urgency": "low"
+  },
+  "t0152": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0153": {
+   "category": "billing",
+   "order_id": "A1156",
+   "urgency": "low"
+  },
+  "t0154": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0155": {
+   "category": "account",
+   "order_id": "A5003",
+   "urgency": "low"
+  },
+  "t0156": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0157": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0158": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0159": {
+   "category": "refund",
+   "order_id": "A2187",
+   "urgency": "high"
+  },
+  "t0160": {
+   "category": "refund",
+   "order_id": "A6910",
+   "urgency": "low"
+  },
+  "t0161": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0162": {
+   "category": "account",
+   "order_id": "A3993",
+   "urgency": "low"
+  },
+  "t0163": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0164": {
+   "category": "shipping",
+   "order_id": "A5540",
+   "urgency": "low"
+  },
+  "t0165": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0166": {
+   "category": "refund",
+   "order_id": "A9444",
+   "urgency": "low"
+  },
+  "t0167": {
+   "category": "shipping",
+   "order_id": "A1046",
+   "urgency": "high"
+  },
+  "t0168": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0169": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0170": {
+   "category": "account",
+   "order_id": "A8695",
+   "urgency": "low"
+  },
+  "t0171": {
+   "category": "refund",
+   "order_id": "A1576",
+   "urgency": "low"
+  },
+  "t0172": {
+   "category": "technical",
+   "order_id": "A5579",
+   "urgency": "low"
+  },
+  "t0173": {
+   "category": "technical",
+   "order_id": "A1625",
+   "urgency": "low"
+  },
+  "t0174": {
+   "category": "technical",
+   "order_id": "A9720",
+   "urgency": "low"
+  },
+  "t0175": {
+   "category": "refund",
+   "order_id": "A4792",
+   "urgency": "low"
+  },
+  "t0176": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0177": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0178": {
+   "category": "account",
+   "order_id": "A5609",
+   "urgency": "high"
+  },
+  "t0179": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0180": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0181": {
+   "category": "technical",
+   "order_id": "A4373",
+   "urgency": "high"
+  },
+  "t0182": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0183": {
+   "category": "account",
+   "order_id": "A2520",
+   "urgency": "low"
+  },
+  "t0184": {
+   "category": "shipping",
+   "order_id": "A4718",
+   "urgency": "high"
+  },
+  "t0185": {
+   "category": "account",
+   "order_id": "A9341",
+   "urgency": "high"
+  },
+  "t0186": {
+   "category": "shipping",
+   "order_id": "A1066",
+   "urgency": "low"
+  },
+  "t0187": {
+   "category": "technical",
+   "order_id": "A4024",
+   "urgency": "low"
+  },
+  "t0188": {
+   "category": "refund",
+   "order_id": "A2570",
+   "urgency": "high"
+  },
+  "t0189": {
+   "category": "technical",
+   "order_id": "A1205",
+   "urgency": "low"
+  },
+  "t0190": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0191": {
+   "category": "shipping",
+   "order_id": "A4090",
+   "urgency": "low"
+  },
+  "t0192": {
+   "category": "account",
+   "order_id": "A6727",
+   "urgency": "high"
+  },
+  "t0193": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0194": {
+   "category": "refund",
+   "order_id": "A9445",
+   "urgency": "high"
+  },
+  "t0195": {
+   "category": "shipping",
+   "order_id": "A7808",
+   "urgency": "high"
+  },
+  "t0196": {
+   "category": "account",
+   "order_id": "A2664",
+   "urgency": "low"
+  },
+  "t0197": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0198": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0199": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0200": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0201": {
+   "category": "refund",
+   "order_id": "A7625",
+   "urgency": "low"
+  },
+  "t0202": {
+   "category": "technical",
+   "order_id": "A7962",
+   "urgency": "low"
+  },
+  "t0203": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0204": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0205": {
+   "category": "refund",
+   "order_id": "A2326",
+   "urgency": "low"
+  },
+  "t0206": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0207": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0208": {
+   "category": "billing",
+   "order_id": "A7443",
+   "urgency": "low"
+  },
+  "t0209": {
+   "category": "account",
+   "order_id": "A5473",
+   "urgency": "high"
+  },
+  "t0210": {
+   "category": "technical",
+   "order_id": "A8633",
+   "urgency": "high"
+  },
+  "t0211": {
+   "category": "account",
+   "order_id": "A8909",
+   "urgency": "low"
+  },
+  "t0212": {
+   "category": "account",
+   "order_id": "A3517",
+   "urgency": "low"
+  },
+  "t0213": {
+   "category": "refund",
+   "order_id": "A8778",
+   "urgency": "high"
+  },
+  "t0214": {
+   "category": "technical",
+   "order_id": "A4777",
+   "urgency": "low"
+  },
+  "t0215": {
+   "category": "technical",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0216": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0217": {
+   "category": "shipping",
+   "order_id": "A4790",
+   "urgency": "low"
+  },
+  "t0218": {
+   "category": "billing",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0219": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0220": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0221": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0222": {
+   "category": "account",
+   "order_id": "A3591",
+   "urgency": "low"
+  },
+  "t0223": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0224": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0225": {
+   "category": "technical",
+   "order_id": "A5757",
+   "urgency": "low"
+  },
+  "t0226": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0227": {
+   "category": "shipping",
+   "order_id": "A2478",
+   "urgency": "high"
+  },
+  "t0228": {
+   "category": "refund",
+   "order_id": "A4269",
+   "urgency": "high"
+  },
+  "t0229": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "high"
+  },
+  "t0230": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0231": {
+   "category": "billing",
+   "order_id": "A2301",
+   "urgency": "low"
+  },
+  "t0232": {
+   "category": "account",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0233": {
+   "category": "billing",
+   "order_id": "A6399",
+   "urgency": "low"
+  },
+  "t0234": {
+   "category": "refund",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0235": {
+   "category": "shipping",
+   "order_id": null,
+   "urgency": "low"
+  },
+  "t0236": {
+   "category": "refund",
+   "order_id": "A2176",
+   "urgency": "high"
+  },
+  "t0237": {
+   "category": "shipping",
+   "order_id": "A1977",
+   "urgency": "low"
+  },
+  "t0238": {
+   "category": "shipping",
+   "order_id": "A1698",
+   "urgency": "low"
+  },
+  "t0239": {
+   "category": "account",
+   "order_id": "A6214",
+   "urgency": "low"
+  }
+ },
+ "prompt_sha": "9f4403111487",
+ "scores": {
+  "t0000": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0001": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0002": {
+   "category": true,
+   "order_id": true,
+   "urgency": false
+  },
+  "t0003": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0004": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0005": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0006": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0007": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0008": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0009": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0010": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0011": {
+   "category": true,
+   "order_id": true,
+   "urgency": false
+  },
+  "t0012": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0013": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0014": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0015": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0016": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0017": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0018": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0019": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0020": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0021": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0022": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0023": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0024": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0025": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0026": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0027": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0028": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0029": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0030": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0031": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0032": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0033": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0034": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0035": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0036": {
+   "category": true,
+   "order_id": false,
+   "urgency": true
+  },
+  "t0037": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0038": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0039": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0040": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0041": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0042": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0043": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0044": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0045": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0046": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0047": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0048": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0049": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0050": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0051": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0052": {
+   "category": false,
+   "order_id": false,
+   "urgency": true
+  },
+  "t0053": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0054": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0055": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0056": {
+   "category": true,
+   "order_id": true,
+   "urgency": false
+  },
+  "t0057": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0058": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0059": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0060": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0061": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0062": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0063": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0064": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0065": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0066": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0067": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0068": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0069": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0070": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0071": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0072": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0073": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0074": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0075": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0076": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0077": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0078": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0079": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0080": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0081": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0082": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0083": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0084": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0085": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0086": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0087": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0088": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0089": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0090": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0091": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0092": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0093": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0094": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0095": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0096": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0097": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0098": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0099": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0100": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0101": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0102": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0103": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0104": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0105": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0106": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0107": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0108": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0109": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0110": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0111": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0112": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0113": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0114": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0115": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0116": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0117": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0118": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0119": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0120": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0121": {
+   "category": true,
+   "order_id": true,
+   "urgency": false
+  },
+  "t0122": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0123": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0124": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0125": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0126": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0127": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0128": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0129": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0130": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0131": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0132": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0133": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0134": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0135": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0136": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0137": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0138": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0139": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0140": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0141": {
+   "category": true,
+   "order_id": false,
+   "urgency": true
+  },
+  "t0142": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0143": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0144": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0145": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0146": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0147": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0148": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0149": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0150": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0151": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0152": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0153": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0154": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0155": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0156": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0157": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0158": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0159": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0160": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0161": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0162": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0163": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0164": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0165": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0166": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0167": {
+   "category": true,
+   "order_id": true,
+   "urgency": false
+  },
+  "t0168": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0169": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0170": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0171": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0172": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0173": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0174": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0175": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0176": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0177": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0178": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0179": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0180": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0181": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0182": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0183": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0184": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0185": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0186": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0187": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0188": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0189": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0190": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0191": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0192": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0193": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0194": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0195": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0196": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0197": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0198": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0199": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0200": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0201": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0202": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0203": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0204": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0205": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0206": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0207": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0208": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0209": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0210": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0211": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0212": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0213": {
+   "category": true,
+   "order_id": true,
+   "urgency": false
+  },
+  "t0214": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0215": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0216": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0217": {
+   "category": false,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0218": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0219": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0220": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0221": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0222": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0223": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0224": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0225": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0226": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0227": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0228": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0229": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0230": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0231": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0232": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0233": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0234": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0235": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0236": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0237": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0238": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  },
+  "t0239": {
+   "category": true,
+   "order_id": true,
+   "urgency": true
+  }
+ },
+ "tokens": 281.26354166666664
+}

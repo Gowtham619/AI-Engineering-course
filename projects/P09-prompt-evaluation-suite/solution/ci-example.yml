@@ -1,0 +1,24 @@
+# Example GitHub Actions workflow for a repository that owns a prompt.
+# Copy to .github/workflows/prompt-eval.yml in your own project and adjust the paths.
+name: prompt evaluation
+on:
+  pull_request:
+    paths: ["prompts/**", "golden.jsonl", "p09_evalsuite.py"]
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      # Reuse responses from earlier runs, so an unchanged prompt costs no model calls.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: prompt-eval-${{ hashFiles('prompts/**', 'golden.jsonl') }}
+          restore-keys: prompt-eval-
+      - run: uv run python p09_evalsuite.py run --prompt prompts/ticket_v1.txt --out runs/candidate.json
+        env:
+          AICOURSE_LLM: ${{ vars.AICOURSE_LLM }}          # "claude" in production; unset runs the simulator
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: uv run python p09_evalsuite.py gate --baseline baseline.json --candidate runs/candidate.json
