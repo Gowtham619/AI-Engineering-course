@@ -54,7 +54,7 @@ One query; document d1 is a full answer (grade 2) and d4 is partial (grade 1). T
 | Ranking | DCG | nDCG@5 |
 |---|---|---|
 | d1, d4, d2, d3, d5 | 3.631 | 1.000 |
-| d2, d1, d3, d4, d5 | 3/log2(3) + 1/log2(5) = 1.893 + 0.431 = 2.324 | 0.640 |
+| d2, d1, d3, d4, d5 | 3/log2(3) + 1/log2(5) = 1.893 + 0.431 = 2.323 | 0.640 |
 | d2, d3, d5, d4, d1 | 1/log2(5) + 3/log2(6) = 0.431 + 1.161 = 1.591 | 0.438 |
 
 Moving the answer from rank 1 to rank 2 costs more than a third of the score.

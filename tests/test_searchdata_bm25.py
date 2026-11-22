@@ -3,8 +3,10 @@ from aicourse.searchdata import load_benchmark
 
 
 def test_bm25_ranks_and_breaks_ties_deterministically():
-    index = BM25().add_all({"a": "cat sat", "b": "cat cat sat on the mat", "c": "dog"})
-    assert [d for d, _ in index.search("cat")] == ["b", "a"]
+    index = BM25().add_all({"a": "cat sat on the mat today", "b": "cat cat sat", "c": "dog"})
+    assert [d for d, _ in index.search("cat")] == ["b", "a"]          # more matches and shorter
+    short = BM25().add_all({"a": "cat sat", "b": "cat cat sat on the mat"})
+    assert short.search("cat")[0][0] == "a"                            # length normalization outweighs the extra match
     tied = BM25().add_all({"y": "same text", "x": "same text"})
     assert [d for d, _ in tied.search("same")] == ["x", "y"]
     assert index.search("nothing") == [] and len(index) == 3

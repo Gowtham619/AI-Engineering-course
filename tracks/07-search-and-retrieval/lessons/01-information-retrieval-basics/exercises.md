@@ -14,7 +14,7 @@ A query has three relevant documents: A (grade 2), B (grade 1), C (grade 1). A s
 <summary>Answers</summary>
 
 1. Precision@5 = 2/5 = 0.4. Recall@5 = 2/3. MRR@5 = 1/2.
-2. DCG = 3/log2(3) + 1/log2(5) = 1.893 + 0.431 = 2.324. Ideal = 3 + 1/log2(3) + 1/log2(4) = 3 + 0.631 + 0.5 = 4.131. nDCG = 0.563.
+2. DCG = 3/log2(3) + 1/log2(5) = 1.893 + 0.431 = 2.323. Ideal = 3 + 1/log2(3) + 1/log2(4) = 3 + 0.631 + 0.5 = 4.131. nDCG = 0.562.
 3. 1.0, with A, B, C in the first three places. Moving A from rank 2 to rank 1 adds the most: the gain of 3 moves from a discount of 0.63 to 1.
 
 </details>
