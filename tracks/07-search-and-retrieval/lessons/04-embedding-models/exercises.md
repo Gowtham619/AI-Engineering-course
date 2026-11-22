@@ -12,7 +12,7 @@ Solutions are in [embeddings_solutions.py](embeddings_solutions.py).
 <summary>Answers</summary>
 
 1. `0.48 + 0.48 = 0.96`; with `d2`, 0.
-2. Temperature 1: `e^0.9 / (e^0.9 + e^0.5 + e^0.4 + e^0.1) = 2.46 / 6.28 = 0.39`. Temperature 0.1: `e^9 / (e^9 + e^5 + e^4 + e^1) = 0.977`. Low temperature makes the same similarities decisive.
+2. Temperature 1: `e^0.9 / (e^0.9 + e^0.5 + e^0.4 + e^0.1) = 2.46 / 6.71 = 0.37`. Temperature 0.1: `e^9 / (e^9 + e^5 + e^4 + e^1) = 0.975`. Low temperature makes the same similarities decisive.
 3. `10^7 × 768 × 4 bytes = 30.7 GB`; at 8 bits, 7.7 GB.
 
 </details>
