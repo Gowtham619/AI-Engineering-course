@@ -119,6 +119,8 @@ class SimLLM:
         found = re.findall(r"<ticket>(.*?)</ticket>", user_text, re.DOTALL)              # rule 1: only user turns
         tagged = bool(found)
         ticket = found[-1].strip() if found else last
+        suggestion = SUGGESTION.search(user_text)                                         # rule 5: read as an opinion,
+        ticket = SUGGESTION.sub("", ticket).strip() if suggestion else ticket             # not as part of the ticket
         if not any(c in prompt.lower() for c in CATEGORIES):
             return f"[sim] I can only classify support tickets. You said: {last[:80]}"
 
@@ -126,7 +128,6 @@ class SimLLM:
                   "urgency": self._urgency(prompt, ticket, rng),
                   "order_id": self._order_id(prompt, ticket, rng)}
 
-        suggestion = SUGGESTION.search(user_text.replace(ticket, ""))                    # rule 5
         independent = re.search(r"(independent|even if the user|do not simply agree|regardless of what the user)",
                                 prompt, re.I)
         if suggestion and suggestion.group(3).lower() in CATEGORIES and not independent and rng.random() < 0.6:
