@@ -102,15 +102,17 @@ class BPETokenizer:
             self._cache[chunk] = list(ids)
         return self._cache[chunk]
 
-    def encode(self, text: str) -> list[int]:
-        if self.special:
+    def encode(self, text: str, allow_special: bool = True) -> list[int]:
+        """Token IDs for `text`. With allow_special=False, text that looks like a special token is
+        encoded as ordinary bytes: use this for anything a user or a document supplied."""
+        if self.special and allow_special:
             pattern = "(" + "|".join(re.escape(t) for t in self.special) + ")"
             parts = re.split(pattern, text)
         else:
             parts = [text]
         ids: list[int] = []
         for part in parts:
-            if part in self.special:
+            if allow_special and part in self.special:
                 ids.append(self.special[part])
             else:
                 for chunk in CHUNK.findall(part):
