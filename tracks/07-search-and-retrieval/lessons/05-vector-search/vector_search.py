@@ -140,7 +140,8 @@ class IVF:
         self.pq = None
         if pq_m:
             residuals = vectors - self.centroids[self.assignment]
-            self.pq = ProductQuantizer(residuals[np.random.default_rng(seed).choice(len(vectors), 5000, replace=False)], pq_m)
+            self.pq = ProductQuantizer(residuals[np.random.default_rng(seed).choice(len(vectors), min(len(vectors), 5000),
+                                                                                    replace=False)], pq_m)
             self.codes = self.pq.encode(residuals)
 
     def search(self, query: np.ndarray, k: int, nprobe: int) -> np.ndarray:
