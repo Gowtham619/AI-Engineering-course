@@ -32,3 +32,10 @@ def test_published_quality_on_unseen_products():
 
 def test_gelu_matches_its_definition():
     assert _gelu(np.array([0.0]))[0] == 0 and abs(_gelu(np.array([3.0]))[0] - 2.996) < 0.01
+
+
+def test_token_vectors_are_unit_length_per_token():
+    model = CourseEmbedder.load()
+    t = model.token_vectors("battery life of the LU-7064")
+    assert t.shape == (6, model.dim) and np.allclose(np.linalg.norm(t, axis=1), 1)
+    assert model.token_vectors("").shape == (1, model.dim)

@@ -59,6 +59,15 @@ class CourseEmbedder:
             vectors[row] = pooled / max(np.linalg.norm(pooled), 1e-9)
         return vectors
 
+    def token_vectors(self, text: str) -> np.ndarray:
+        """One unit vector per token, before pooling: what late-interaction (ColBERT-style) scoring compares."""
+        ids = [i for i in self.token_ids(text) if i]
+        if not ids:
+            return np.zeros((1, self.dim), dtype=np.float32)
+        x = self.embedding[ids]
+        x = x + _gelu(x @ self.w1.T + self.b1) @ self.w2.T + self.b2
+        return x / np.maximum(np.linalg.norm(x, axis=1, keepdims=True), 1e-9)
+
     def save(self, path: Path = DEFAULT_PATH) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         np.savez_compressed(path, vocab=np.array(self.vocab), buckets=self.buckets, embedding=self.embedding,
