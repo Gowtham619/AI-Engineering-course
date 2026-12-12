@@ -111,7 +111,7 @@ From the solutions: **tables as sentences**,
 The weight of the Atlas tablet is 173 g. The water resistance of the Atlas tablet is IP54. The price of the Atlas tablet is $213.
 ```
 
-and **near-duplicate detection** with word 5-gram overlap, which finds a copy of a guide with a changed sentence (Jaccard 0.914) and nothing else.
+which changes retrieval dramatically: on the 36 specification questions, the right section ranks first 0.111 of the time for BM25 on the raw table and 1.000 on the sentences, and 0.278 against 0.944 for embeddings. A table row does not name its product; a sentence does. And **near-duplicate detection** with word 5-gram overlap, which finds a copy of a guide with a changed sentence (Jaccard 0.914) and nothing else.
 
 ## In production
 

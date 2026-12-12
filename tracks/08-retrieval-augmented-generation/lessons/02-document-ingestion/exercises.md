@@ -26,12 +26,12 @@ Drop the repeated header "Acme Corp - Router X1" (it appears twice) and "Page 4 
 
 ## 1. Tables as sentences
 
-Write `table_to_sentences(product, body)`. Index the specification tables both ways and compare retrieval of weight and price questions with embeddings only. Why does the sentence form help embeddings more than BM25?
+Write `table_to_sentences(product, body)`. Index the specification tables both ways and measure top-1 retrieval of specification questions (weight, water resistance, price) with BM25 only and with embeddings only. Which gains more, and why?
 
 <details>
 <summary>Answer</summary>
 
-The sentence repeats the product name and reads like a question's answer, so its vector lands near the question's. BM25 already matches the product name through the chunk's label (contextual indexing), so it gains less.
+Both gain enormously. On the 36 specification questions, the supporting section ranked first 0.111 of the time with BM25 on the table and 1.000 on the sentences; with embeddings, 0.278 and 0.944. Each sentence repeats the product name, so the specification chunk now matches the product in the question as strongly as the prose sections do, and its wording ("the weight of the X is") is close to the question's. Before measuring, it is tempting to predict that only embeddings would benefit: measure.
 
 </details>
 
