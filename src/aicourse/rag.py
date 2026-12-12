@@ -46,6 +46,30 @@ def section_chunks(doc_id: str, markdown: str) -> list[Chunk]:
     return chunks
 
 
+def table_rows_as_sentences(subject: str, body: str) -> str:
+    """'| Weight | 173 g |' -> 'The weight of the Nova phone is 173 g.' (lesson 8.2): rows that name their subject."""
+    out = []
+    for line in body.splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if line.startswith("|") and len(cells) == 2 and cells[0].lower() not in ("property", "---", ""):
+            out.append(f"The {cells[0].lower()} of the {subject} is {cells[1]}.")
+        elif not line.startswith("|"):
+            out.append(line)
+    return " ".join(out)
+
+
+def guide_chunks(docset) -> list[Chunk]:
+    """The standard index for lessons 8.4 onwards: one chunk per section of every guide (the clean Markdown
+    version), with table rows rendered as sentences."""
+    chunks = []
+    for g in docset.guides.values():
+        for c in section_chunks(g.id, g.markdown()):
+            if "|" in c.text:
+                c.text = table_rows_as_sentences(g.product, c.text)
+            chunks.append(c)
+    return chunks
+
+
 class Retriever:
     """Hybrid retrieval (Track 7): z-scored BM25 and embedding scores, weighted. `contextual` prepends each chunk's
     document title and section to the text that is indexed (contextual retrieval, lesson 8.3)."""

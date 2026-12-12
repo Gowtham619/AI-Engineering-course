@@ -69,9 +69,9 @@ ATTRIBUTES = {
                 re.compile(r"lasts about (\d+) hours"), "{v} hours", (5, 60)),
     "warranty": (("warranty", "guarantee"), re.compile(r"(\d+)-month warranty"), "{v} months", (6, 48)),
     "reset": (("reset",), re.compile(r"hold the power button for (\d+) seconds"), "{v} seconds", (3, 30)),
-    "weight": (("weigh", "heavier"), re.compile(r"Weight\s*\|?\s*(\d+) g"), "{v} g", (20, 900)),
-    "water": (("water", "waterproof"), re.compile(r"Water resistance\s*\|?\s*(IP\w+|none)"), "{v}", None),
-    "price": (("cost", "price"), re.compile(r"Price\s*\|?\s*\$(\d+)"), "${v}", (49, 1200)),
+    "weight": (("weigh", "heavier"), re.compile(r"Weight(?: of the [A-Z]\w+ \w+ is|\s*\|?)\s*(\d+) g", re.I), "{v} g", (20, 900)),
+    "water": (("water", "waterproof"), re.compile(r"Water resistance(?: of the [A-Z]\w+ \w+ is|\s*\|?)\s*(IP\w+|none)", re.I), "{v}", None),
+    "price": (("cost", "price"), re.compile(r"Price(?: of the [A-Z]\w+ \w+ is|\s*\|?)\s*\$(\d+)", re.I), "${v}", (49, 1200)),
 }
 PARTNER = re.compile(r"uses the same charger as the ([A-Z]\w+ \w+)")
 
