@@ -1,6 +1,6 @@
 """Solutions for lesson 8.3.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/03-chunking-strategies/chunking_solutions.py
+    uv run python tracks/08-rag/lessons/03-chunking-strategies/chunking_solutions.py
 """
 from __future__ import annotations
 

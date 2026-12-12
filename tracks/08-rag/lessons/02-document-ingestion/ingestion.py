@@ -1,6 +1,6 @@
 """Lesson 8.2: turning documents as they arrive (Markdown, HTML, text extracted from PDFs) into clean sections.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/02-document-ingestion/ingestion.py
+    uv run python tracks/08-rag/lessons/02-document-ingestion/ingestion.py
 
 Each parser returns a Document: a title, metadata and a list of (heading, body) sections. Standard library only.
 """

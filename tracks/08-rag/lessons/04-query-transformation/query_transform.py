@@ -1,6 +1,6 @@
 """Lesson 8.4: query transformation. Change the question before retrieval.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/04-query-transformation/query_transform.py
+    uv run python tracks/08-rag/lessons/04-query-transformation/query_transform.py
 
 Each transformation is normally one model call. Here the "model" steps are small functions that do what a
 model would be prompted to do (each docstring gives the prompt), so the experiment is offline, free and

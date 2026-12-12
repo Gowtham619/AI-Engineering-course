@@ -43,7 +43,7 @@ Correctness needs reference answers; faithfulness does not, which is why it can 
 [rag_eval.py](rag_eval.py) keeps one `Record` per question (question, gold answer, support, retrieved chunks, reply), so any metric can be computed afterwards without rerunning anything.
 
 ```bash
-uv run python tracks/08-retrieval-augmented-generation/lessons/06-rag-evaluation/rag_eval.py
+uv run python tracks/08-rag/lessons/06-rag-evaluation/rag_eval.py
 ```
 
 ### 1. The suite, by question kind

@@ -1,6 +1,6 @@
 """Solutions for lesson 8.4.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/04-query-transformation/query_transform_solutions.py
+    uv run python tracks/08-rag/lessons/04-query-transformation/query_transform_solutions.py
 """
 from __future__ import annotations
 

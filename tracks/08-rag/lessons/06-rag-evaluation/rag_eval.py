@@ -1,6 +1,6 @@
 """Lesson 8.6: evaluating a RAG system. Metrics per stage, uncertainty, synthetic test sets, regression gates.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/06-rag-evaluation/rag_eval.py
+    uv run python tracks/08-rag/lessons/06-rag-evaluation/rag_eval.py
 
 Retrieval metrics are real measurements. Answer metrics use the simulated reader (lesson 8.1), so their
 sizes are the simulator's; the evaluation code is what you would run on a real model's answers.

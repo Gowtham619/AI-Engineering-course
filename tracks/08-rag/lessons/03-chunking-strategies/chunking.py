@@ -1,6 +1,6 @@
 """Lesson 8.3: chunking strategies, compared at an equal context budget.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/03-chunking-strategies/chunking.py
+    uv run python tracks/08-rag/lessons/03-chunking-strategies/chunking.py
 
 Every chunker works on the same text: each guide as "heading\\nbody" sections. Every chunk records which
 sections it overlaps, so retrieval recall is measured exactly whatever the chunk boundaries.

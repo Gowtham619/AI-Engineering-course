@@ -1,6 +1,6 @@
 """Lesson 8.1: the RAG pipeline end to end: ingest, chunk, index, retrieve, augment, generate.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/01-rag-architecture/rag_basics.py
+    uv run python tracks/08-rag/lessons/01-rag-architecture/rag_basics.py
 
 The documents are aicourse.docset's user guides. The reader is aicourse.reader.SimReader, a simulated model
 whose rules are documented in its source; retrieval numbers are real measurements.

@@ -54,7 +54,7 @@ def split(start, end, level):
 then merges neighbours while they fit.
 
 ```bash
-uv run python tracks/08-retrieval-augmented-generation/lessons/03-chunking-strategies/chunking.py
+uv run python tracks/08-rag/lessons/03-chunking-strategies/chunking.py
 ```
 
 ### At a 200-token budget

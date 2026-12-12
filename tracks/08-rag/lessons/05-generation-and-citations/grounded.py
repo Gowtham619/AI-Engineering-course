@@ -1,6 +1,6 @@
 """Lesson 8.5: generation and citations. Prompting for grounded answers and checking them.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/05-generation-and-citations/grounded.py
+    uv run python tracks/08-rag/lessons/05-generation-and-citations/grounded.py
 
 Answers come from the simulated reader (lesson 8.1), whose rules copy behaviour reported for real models:
 distractors, invention when nothing is found, lost in the middle, occasional wrong citation numbers. The

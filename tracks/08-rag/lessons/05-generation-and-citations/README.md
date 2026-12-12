@@ -46,7 +46,7 @@ Models use information at the start and end of a long context more reliably than
 [grounded.py](grounded.py) runs four experiments on the lesson 8.4 index. Answers come from the simulated reader, so the sizes are the simulator's; the checks are real code that works on any model's output.
 
 ```bash
-uv run python tracks/08-retrieval-augmented-generation/lessons/05-generation-and-citations/grounded.py
+uv run python tracks/08-rag/lessons/05-generation-and-citations/grounded.py
 ```
 
 ### 1. Instructions

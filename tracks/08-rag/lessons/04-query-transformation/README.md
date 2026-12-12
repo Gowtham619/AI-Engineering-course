@@ -47,7 +47,7 @@ def iterative_run(question, retriever, llm, k=3):
 ```
 
 ```bash
-uv run python tracks/08-retrieval-augmented-generation/lessons/04-query-transformation/query_transform.py
+uv run python tracks/08-rag/lessons/04-query-transformation/query_transform.py
 ```
 
 ### Follow-up questions

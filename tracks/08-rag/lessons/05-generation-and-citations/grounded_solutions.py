@@ -1,6 +1,6 @@
 """Solutions for lesson 8.5.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/05-generation-and-citations/grounded_solutions.py
+    uv run python tracks/08-rag/lessons/05-generation-and-citations/grounded_solutions.py
 """
 from __future__ import annotations
 

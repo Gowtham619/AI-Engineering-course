@@ -34,7 +34,7 @@ Each has a well-known pattern. Each also adds indexing work and new ways to fail
 [advanced.py](advanced.py) implements the first, second and fourth patterns on the lesson 8.4 index. Extraction would be a model call per document in production; here regular expressions do it, which works perfectly on generated documents and would not on real ones (see the solutions for how to measure extraction).
 
 ```bash
-uv run python tracks/08-retrieval-augmented-generation/lessons/07-advanced-rag/advanced.py
+uv run python tracks/08-rag/lessons/07-advanced-rag/advanced.py
 ```
 
 ### 1. Parent-child retrieval

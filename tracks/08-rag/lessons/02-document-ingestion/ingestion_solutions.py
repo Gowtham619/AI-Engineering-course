@@ -1,6 +1,6 @@
 """Solutions for lesson 8.2.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/02-document-ingestion/ingestion_solutions.py
+    uv run python tracks/08-rag/lessons/02-document-ingestion/ingestion_solutions.py
 """
 from __future__ import annotations
 

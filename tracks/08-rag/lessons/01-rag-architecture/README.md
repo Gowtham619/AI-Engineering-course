@@ -74,7 +74,7 @@ reply = llm.complete([{"role": "user", "content": prompt}]).text
 ```
 
 ```bash
-uv run python tracks/08-retrieval-augmented-generation/lessons/01-rag-architecture/rag_basics.py
+uv run python tracks/08-rag/lessons/01-rag-architecture/rag_basics.py
 ```
 
 ```

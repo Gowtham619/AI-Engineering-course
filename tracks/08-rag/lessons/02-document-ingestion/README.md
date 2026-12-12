@@ -83,7 +83,7 @@ The tests check that all three parsers recover the same seven sections, the same
 The same chunker (fixed 400-character windows) on the raw files and on the parsed text, with single-fact questions grouped by the format their guide was published in:
 
 ```bash
-uv run python tracks/08-retrieval-augmented-generation/lessons/02-document-ingestion/ingestion.py
+uv run python tracks/08-rag/lessons/02-document-ingestion/ingestion.py
 ```
 
 ```

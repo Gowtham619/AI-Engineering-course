@@ -1,6 +1,6 @@
 """Lesson 8.7: advanced RAG patterns. Parent-child retrieval, a knowledge graph, structured extraction.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/07-advanced-rag/advanced.py
+    uv run python tracks/08-rag/lessons/07-advanced-rag/advanced.py
 
 Retrieval numbers are real; answers come from the simulated reader of lesson 8.1. Extraction (sentences to
 graph edges and table rows) would be a model call per document in production; here it is regular expressions,

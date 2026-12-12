@@ -1,6 +1,6 @@
 """Solutions for lesson 8.6.
 
-    uv run python tracks/08-retrieval-augmented-generation/lessons/06-rag-evaluation/rag_eval_solutions.py
+    uv run python tracks/08-rag/lessons/06-rag-evaluation/rag_eval_solutions.py
 """
 from __future__ import annotations
 
