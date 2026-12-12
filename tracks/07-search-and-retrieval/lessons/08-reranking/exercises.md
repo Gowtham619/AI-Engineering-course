@@ -11,7 +11,7 @@ Solutions are in [reranking_solutions.py](reranking_solutions.py).
 <details>
 <summary>Answers</summary>
 
-1. If the 50 pairs run as one batch, roughly the time of one batch, often 10 to 30 ms; if strictly sequential, 200 ms. Batching decides throughput: at 20 ms per batch, about 50 queries a second.
+1. `50 × 4 ms = 200 ms` per query, so one GPU serves about 5 queries a second. That is why rerank depth is kept small, models are distilled, and many queries' pairs are batched together.
 2. 0.85 and 0.97: a reranker cannot exceed first-stage recall at its depth.
 3. `softmax(0.2, 0.9, 0.5) = (0.23, 0.46, 0.31)`.
 
