@@ -11,7 +11,8 @@ $ python p10_engine.py serve --port 8010
 serving 810 documents on http://127.0.0.1:8010
 
 $ curl 'localhost:8010/search?q="battery+life"+nova&k=3'
-{"query": "\"battery life\" nova", "results": [{"id": "d0135", "score": 9.81, "title": "Nova phone: battery life"}, ...]}
+{"query": "\"battery life\" nova", "results": [{"id": "d0550", "score": 12.518, "title": "Nova camera: battery life"},
+ {"id": "d0600", "score": 9.737, "title": "About battery life"}, {"id": "d0250", "score": 9.2031, "title": "Juno earbuds: battery life"}]}
 
 $ python p10_engine.py evaluate
 engine ndcg@10         0.430
