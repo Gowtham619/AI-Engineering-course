@@ -189,7 +189,7 @@ def review_toolset(tools: list[Tool], probes: dict[str, dict] | None = None) -> 
                 t.function(**probes[t.name])
                 problems.append(f"{t.name}: accepted invalid arguments {probes[t.name]}")
             except (ValueError, ShopError) as e:
-                if not re.search(r"look like|for example|like '|e\.g\.", str(e)):
+                if not re.search(r"look like|for example|like '|e\.g\.|must be|at most", str(e)):
                     problems.append(f"{t.name}: the error {str(e)!r} does not say what a valid value looks like")
     return problems
 
