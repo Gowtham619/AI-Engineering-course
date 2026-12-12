@@ -127,3 +127,23 @@ def evaluate_rag(questions, run) -> dict[str, dict[str, float]]:
                 by_kind[key]["recall"].append(supports_found(q, chunks))
     return {kind: {name: (sum(v) / len(v) if v else float("nan")) for name, v in metrics.items()}
             for kind, metrics in by_kind.items()}
+
+
+# --- Groundedness (lesson 8.5) -----------------------------------------------------------------------------------------
+
+_STOP = set("the a an of is are was in on for to and or with it its this that does do has have by be as at from "
+            "what which how long much many".split())
+
+
+def _terms(text: str) -> set[str]:
+    return {w.rstrip("s") if len(w) > 3 else w for w in re.findall(r"[a-z0-9]+(?:\.[0-9]+)?", text.lower().replace("$", " "))}
+
+
+def grounded(reply: str, question: str, chunks: list[Chunk]) -> bool:
+    """Lesson 8.5's lexical check: a refusal, or an answer whose added words (beyond the question) all appear in
+    one source. Cheap and strict: paraphrases raise false alarms, and negations can slip through."""
+    if reply.startswith("I don't know"):
+        return True
+    claims = _terms(re.sub(r"\[\d+\]", "", reply)) - _terms(question) - _STOP
+    return not claims or any(claims <= _terms(f"{c.label} {c.text}") for c in chunks)
+
