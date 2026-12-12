@@ -2,7 +2,7 @@
 
 A hands-on course that takes a programmer who is new to AI to job-ready AI engineer. You learn each idea by building it from scratch, then by using the production tool, then by shipping a project.
 
-**Status:** in progress. The full syllabus and project catalog are written. Tracks [0](tracks/00-orientation/README.md), [1](tracks/01-python/README.md), [2](tracks/02-dsa/README.md), [3](tracks/03-math/README.md), [4](tracks/04-ml-and-deep-learning/README.md), [5](tracks/05-transformers-and-llms/README.md) and [6](tracks/06-prompt-and-context-engineering/README.md) are complete with their projects, and [7.2 BM25 from scratch](tracks/07-search-and-retrieval/lessons/02-bm25-from-scratch/README.md) is written. Each track README shows which lessons are written.
+**Status:** in progress. The full syllabus and project catalog are written. Tracks [0](tracks/00-orientation/README.md), [1](tracks/01-python/README.md), [2](tracks/02-dsa/README.md), [3](tracks/03-math/README.md), [4](tracks/04-ml-and-deep-learning/README.md), [5](tracks/05-transformers-and-llms/README.md), [6](tracks/06-prompt-and-context-engineering/README.md) and [7](tracks/07-search-and-retrieval/README.md) are complete with their projects. Each track README shows which lessons are written.
 
 ## What it covers
 
