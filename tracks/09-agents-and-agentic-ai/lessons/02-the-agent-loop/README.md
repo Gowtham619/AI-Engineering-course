@@ -124,7 +124,7 @@ A cap is safe while it is above the size of the results the agent needs. Below t
 
 ### Compaction can break the agent
 
-The solutions replace every old tool result over 200 characters with a stub, `[old result removed, 412 characters]`, before each model call:
+The solutions replace every old tool result over 200 characters with a stub, `[old result removed, N characters]`, before each model call:
 
 ```
 full history                   success 0.966, tokens 3653, runs hitting the step limit 0
